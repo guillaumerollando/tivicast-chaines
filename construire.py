@@ -15,6 +15,10 @@ EXTRA = {
     "es": ("https://www.tdtchannels.com/lists/tv.m3u8", None, r"^(Int\.|Eventuales|Deportivos Int)"),
     "pt": ("https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u", r"^TV$", None),
 }
+# Listes par langue (téléphone dont le pays n'est pas connu), avec les règles de leur pays principal.
+LANGS = {"eng": "us", "fra": "fr", "spa": "es", "deu": "de", "ita": "it", "nld": "nl", "por": "br", "ara": "eg", "ces": "cz",
+         "hin": "in", "ind": "id", "jpn": "jp", "kor": "kr", "pol": "pl", "ron": "ro", "rus": "ru", "swe": "se", "tha": "th",
+         "tur": "tr", "ukr": "ua", "vie": "vn", "zho": "cn"}
 HERE = os.path.dirname(os.path.abspath(__file__))
 # Services gratuits payés par la pub : leurs chaînes sont gratuites, même celles qui portent un nom de chaîne payante.
 FAST_HOST = re.compile(r"(^|\.)(pluto\.tv|plex\.tv|plex\.wurl\.com|wurl\.(com|tv)|amagi\.tv|samsung\.[a-z.]+|jmp2\.uk|rakuten\.tv|roku\.com|"
@@ -57,7 +61,9 @@ def rules(name):
 
 
 PAY, FREE, BANNED = rules("payantes.txt"), rules("gratuites.txt"), rules("interdites.txt")
-def match(rs, cc, name): return any((c is None or cc in c) and r.search(name) for c, r in rs)
+def match(rs, cc, name):
+    cc = LANGS.get(cc, cc)
+    return any((c is None or cc in c) and r.search(name) for c, r in rs)
 
 
 class Entry:
@@ -89,6 +95,12 @@ def parse(text):
     return out
 
 
+def guides(text):
+    """Adresses des guides des programmes, écrites en tête de la liste."""
+    m = re.search(r'(?:x-tvg-url|url-tvg)="([^"]+)"', (text or "").split("\n", 1)[0])
+    return [u.strip() for u in m[1].split(",") if u.strip()] if m else []
+
+
 def main():
     dest = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "site")
     only = {c.lower() for c in sys.argv[2:]}
@@ -96,16 +108,21 @@ def main():
     codes = [{"GB": "UK"}.get(c["code"], c["code"]).lower() for c in json.loads(get(f"{ORG}/api/countries.json"))]
     codes = [c for c in codes if not only or c in only]
 
+    files = {cc: f"countries/{cc}" for cc in codes}
+    if not only: files |= {g: f"languages/{g}" for g in LANGS}
+    epg = {}
+
     def load(cc):
-        l = parse(get(f"{ORG}/iptv/countries/{cc}.m3u"))
+        text = get(f"{ORG}/iptv/{files[cc]}.m3u")
+        l, epg[cc] = parse(text), guides(text)
         if cc in EXTRA:
             url, keep, drop = EXTRA[cc]
-            try: more = parse(get(url))
+            try: text = get(url); more = parse(text); epg[cc] = guides(text) + epg[cc]
             except OSError as e: print(f"{cc} : {url} injoignable ({e})", file=sys.stderr); more = []
             # L'annuaire national d'abord : mieux tenu, dans l'ordre des chaînes.
             l = [e for e in more if (not keep or re.search(keep, e.group)) and not (drop and re.search(drop, e.group))] + l
         return l
-    with cf.ThreadPoolExecutor(8) as ex: lists = dict(zip(codes, ex.map(load, codes)))
+    with cf.ThreadPoolExecutor(8) as ex: lists = dict(zip(files, ex.map(load, files)))
 
     def fast(e):
         return bool(FAST_HOST.search(e.host) or FAST_NET.search((channels.get(e.id) or {}).get("network") or ""))
@@ -119,7 +136,7 @@ def main():
             if pay(cc, e): paid[e.host].add(e.key)
     pirate = {h for h, names in paid.items() if len(names) >= 2 and not SHARED.search(h)}
 
-    os.makedirs(os.path.join(dest, "countries"), exist_ok=True)
+    for d in ("countries", "languages"): os.makedirs(os.path.join(dest, d), exist_ok=True)
     report, total = {}, 0
     for cc, l in lists.items():
         kept, seen, why = [], set(), collections.Counter()
@@ -135,13 +152,14 @@ def main():
             if e.host in pirate and not match(FREE, cc, e.key): why["serveur"] += 1; continue
             seen |= {u, e.url}; kept.append(e)
         if not kept: continue
-        with open(os.path.join(dest, "countries", cc + ".m3u"), "w", encoding="utf-8") as f:
-            f.write("#EXTM3U\n" + "\n".join("\n".join(e.lines()) for e in kept) + "\n")
-        report[cc] = {"avant": len(l), "apres": len(kept), **why}; total += len(kept)
+        with open(os.path.join(dest, files[cc] + ".m3u"), "w", encoding="utf-8") as f:
+            f.write("#EXTM3U" + (f' x-tvg-url="{",".join(dict.fromkeys(epg[cc]))}"' if epg.get(cc) else "") + "\n" + "\n".join("\n".join(e.lines()) for e in kept) + "\n")
+        report[cc] = {"avant": len(l), "apres": len(kept), **why}
+        if cc not in LANGS: total += len(kept)
     json.dump({"date": time.strftime("%Y-%m-%d"), "chaines": total, "pays": report}, open(os.path.join(dest, "rapport.json"), "w"), indent=1)
-    print(f"{len(report)} pays, {total} chaînes ; serveurs écartés : {len(pirate)}")
+    print(f"{sum(c not in LANGS for c in report)} pays, {total} chaînes ; serveurs écartés : {len(pirate)}")
     # Une source en panne ne doit pas vider les listes : on refuse de publier un résultat trop maigre.
-    if not only and (len(report) < 150 or total < 5000): sys.exit("résultat trop maigre : rien n'est publié")
+    if not only and (len(report) < 170 or total < 5000): sys.exit("résultat trop maigre : rien n'est publié")
     return lists, pay, pirate
 
 
