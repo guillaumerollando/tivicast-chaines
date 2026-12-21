@@ -97,7 +97,7 @@ def parse(text):
 
 def guides(text):
     """Adresses des guides des programmes, écrites en tête de la liste."""
-    m = re.search(r'(?:x-tvg-url|url-tvg)="([^"]+)"', (text or "").split("\n", 1)[0])
+    m = re.search(r'(?:x-tvg-url|url-tvg)="([^"]+)"', (text or "")[:2000])
     return [u.strip() for u in m[1].split(",") if u.strip()] if m else []
 
 
