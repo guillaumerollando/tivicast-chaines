@@ -1,0 +1,963 @@
+{
+ "date": "2026-12-21",
+ "chaines": 9733,
+ "pays": {
+  "af": {
+   "avant": 26,
+   "apres": 25,
+   "serveur": 1
+  },
+  "al": {
+   "avant": 25,
+   "apres": 15,
+   "serveur": 8,
+   "payante": 2
+  },
+  "dz": {
+   "avant": 19,
+   "apres": 7,
+   "serveur": 12
+  },
+  "ad": {
+   "avant": 9,
+   "apres": 6,
+   "serveur": 2,
+   "payante": 1
+  },
+  "ao": {
+   "avant": 3,
+   "apres": 3
+  },
+  "ag": {
+   "avant": 1,
+   "apres": 1
+  },
+  "ar": {
+   "avant": 213,
+   "apres": 163,
+   "serveur": 27,
+   "payante": 23
+  },
+  "am": {
+   "avant": 4,
+   "apres": 4
+  },
+  "aw": {
+   "avant": 12,
+   "apres": 12
+  },
+  "au": {
+   "avant": 79,
+   "apres": 72,
+   "payante": 4,
+   "serveur": 3
+  },
+  "at": {
+   "avant": 101,
+   "apres": 90,
+   "serveur": 5,
+   "payante": 6
+  },
+  "az": {
+   "avant": 8,
+   "apres": 7,
+   "serveur": 1
+  },
+  "bs": {
+   "avant": 4,
+   "apres": 4
+  },
+  "bh": {
+   "avant": 6,
+   "apres": 4,
+   "serveur": 2
+  },
+  "bd": {
+   "avant": 37,
+   "apres": 30,
+   "payante": 3,
+   "serveur": 4
+  },
+  "bb": {
+   "avant": 1,
+   "apres": 1
+  },
+  "by": {
+   "avant": 26,
+   "apres": 19,
+   "serveur": 6,
+   "interdite": 1
+  },
+  "be": {
+   "avant": 49,
+   "apres": 36,
+   "serveur": 5,
+   "payante": 7,
+   "interdite": 1
+  },
+  "bz": {
+   "avant": 2,
+   "apres": 2
+  },
+  "bj": {
+   "avant": 12,
+   "apres": 12
+  },
+  "bo": {
+   "avant": 127,
+   "apres": 57,
+   "serveur": 47,
+   "payante": 23
+  },
+  "bq": {
+   "avant": 6,
+   "apres": 6
+  },
+  "ba": {
+   "avant": 19,
+   "apres": 14,
+   "payante": 2,
+   "serveur": 3
+  },
+  "br": {
+   "avant": 410,
+   "apres": 304,
+   "serveur": 66,
+   "payante": 40
+  },
+  "vg": {
+   "avant": 2,
+   "apres": 2
+  },
+  "bn": {
+   "avant": 2,
+   "apres": 2
+  },
+  "bg": {
+   "avant": 90,
+   "apres": 21,
+   "serveur": 35,
+   "payante": 34
+  },
+  "bf": {
+   "avant": 6,
+   "apres": 6
+  },
+  "bi": {
+   "avant": 3,
+   "apres": 3
+  },
+  "kh": {
+   "avant": 26,
+   "apres": 20,
+   "serveur": 6
+  },
+  "cm": {
+   "avant": 19,
+   "apres": 19
+  },
+  "ca": {
+   "avant": 269,
+   "apres": 239,
+   "serveur": 24,
+   "payante": 5,
+   "interdite": 1
+  },
+  "cv": {
+   "avant": 1,
+   "apres": 1
+  },
+  "td": {
+   "avant": 1,
+   "apres": 1
+  },
+  "cl": {
+   "avant": 226,
+   "apres": 181,
+   "serveur": 28,
+   "payante": 17
+  },
+  "cn": {
+   "avant": 158,
+   "apres": 79,
+   "serveur": 78,
+   "payante": 1
+  },
+  "co": {
+   "avant": 173,
+   "apres": 87,
+   "serveur": 60,
+   "payante": 26
+  },
+  "cr": {
+   "avant": 66,
+   "apres": 56,
+   "serveur": 10
+  },
+  "hr": {
+   "avant": 29,
+   "apres": 17,
+   "payante": 5,
+   "serveur": 7
+  },
+  "cu": {
+   "avant": 5,
+   "apres": 4,
+   "serveur": 1
+  },
+  "cw": {
+   "avant": 6,
+   "apres": 6
+  },
+  "cy": {
+   "avant": 21,
+   "apres": 15,
+   "payante": 3,
+   "serveur": 3
+  },
+  "cz": {
+   "avant": 110,
+   "apres": 29,
+   "payante": 43,
+   "serveur": 38
+  },
+  "cd": {
+   "avant": 18,
+   "apres": 10,
+   "serveur": 8
+  },
+  "dk": {
+   "avant": 112,
+   "apres": 110,
+   "payante": 2
+  },
+  "do": {
+   "avant": 254,
+   "apres": 239,
+   "serveur": 11,
+   "payante": 4
+  },
+  "ec": {
+   "avant": 125,
+   "apres": 70,
+   "serveur": 30,
+   "payante": 25
+  },
+  "eg": {
+   "avant": 33,
+   "apres": 17,
+   "serveur": 16
+  },
+  "sv": {
+   "avant": 36,
+   "apres": 28,
+   "serveur": 8
+  },
+  "gq": {
+   "avant": 2,
+   "apres": 2
+  },
+  "er": {
+   "avant": 2,
+   "apres": 2
+  },
+  "ee": {
+   "avant": 24,
+   "apres": 18,
+   "payante": 4,
+   "serveur": 2
+  },
+  "et": {
+   "avant": 4,
+   "apres": 4
+  },
+  "fi": {
+   "avant": 24,
+   "apres": 7,
+   "payante": 8,
+   "serveur": 9
+  },
+  "fr": {
+   "avant": 246,
+   "apres": 161,
+   "payante": 57,
+   "serveur": 27,
+   "interdite": 1
+  },
+  "gf": {
+   "avant": 1,
+   "apres": 1
+  },
+  "pf": {
+   "avant": 1,
+   "apres": 1
+  },
+  "gm": {
+   "avant": 1,
+   "apres": 1
+  },
+  "ge": {
+   "avant": 17,
+   "apres": 14,
+   "serveur": 1,
+   "payante": 2
+  },
+  "de": {
+   "avant": 282,
+   "apres": 253,
+   "serveur": 9,
+   "payante": 19,
+   "interdite": 1
+  },
+  "gh": {
+   "avant": 13,
+   "apres": 12,
+   "serveur": 1
+  },
+  "gr": {
+   "avant": 77,
+   "apres": 72,
+   "payante": 3,
+   "serveur": 2
+  },
+  "gp": {
+   "avant": 5,
+   "apres": 5
+  },
+  "gu": {
+   "avant": 3,
+   "apres": 3
+  },
+  "gt": {
+   "avant": 67,
+   "apres": 56,
+   "serveur": 11
+  },
+  "gg": {
+   "avant": 1,
+   "apres": 1
+  },
+  "gn": {
+   "avant": 10,
+   "apres": 10
+  },
+  "gy": {
+   "avant": 7,
+   "apres": 7
+  },
+  "ht": {
+   "avant": 27,
+   "apres": 23,
+   "serveur": 3,
+   "payante": 1
+  },
+  "hn": {
+   "avant": 82,
+   "apres": 73,
+   "serveur": 9
+  },
+  "hk": {
+   "avant": 18,
+   "apres": 10,
+   "serveur": 7,
+   "payante": 1
+  },
+  "hu": {
+   "avant": 164,
+   "apres": 69,
+   "payante": 35,
+   "serveur": 60
+  },
+  "is": {
+   "avant": 5,
+   "apres": 4,
+   "payante": 1
+  },
+  "in": {
+   "avant": 823,
+   "apres": 782,
+   "serveur": 13,
+   "payante": 27,
+   "interdite": 1
+  },
+  "id": {
+   "avant": 177,
+   "apres": 138,
+   "serveur": 36,
+   "payante": 3
+  },
+  "ir": {
+   "avant": 157,
+   "apres": 151,
+   "serveur": 6
+  },
+  "iq": {
+   "avant": 58,
+   "apres": 56,
+   "serveur": 2
+  },
+  "ie": {
+   "avant": 59,
+   "apres": 43,
+   "payante": 11,
+   "serveur": 5
+  },
+  "il": {
+   "avant": 76,
+   "apres": 17,
+   "serveur": 57,
+   "payante": 2
+  },
+  "it": {
+   "avant": 381,
+   "apres": 319,
+   "serveur": 23,
+   "payante": 39
+  },
+  "ci": {
+   "avant": 20,
+   "apres": 19,
+   "serveur": 1
+  },
+  "jm": {
+   "avant": 8,
+   "apres": 8
+  },
+  "jp": {
+   "avant": 17,
+   "apres": 14,
+   "serveur": 2,
+   "payante": 1
+  },
+  "jo": {
+   "avant": 21,
+   "apres": 14,
+   "serveur": 7
+  },
+  "kz": {
+   "avant": 35,
+   "apres": 17,
+   "serveur": 18
+  },
+  "ke": {
+   "avant": 41,
+   "apres": 41
+  },
+  "xk": {
+   "avant": 13,
+   "apres": 11,
+   "serveur": 2
+  },
+  "kw": {
+   "avant": 15,
+   "apres": 12,
+   "serveur": 3
+  },
+  "kg": {
+   "avant": 8,
+   "apres": 3,
+   "serveur": 5
+  },
+  "la": {
+   "avant": 11,
+   "apres": 11
+  },
+  "lv": {
+   "avant": 21,
+   "apres": 13,
+   "payante": 5,
+   "serveur": 3
+  },
+  "lb": {
+   "avant": 31,
+   "apres": 26,
+   "serveur": 5
+  },
+  "ly": {
+   "avant": 6,
+   "apres": 6
+  },
+  "li": {
+   "avant": 4,
+   "apres": 1,
+   "payante": 3
+  },
+  "lt": {
+   "avant": 21,
+   "apres": 14,
+   "payante": 5,
+   "serveur": 2
+  },
+  "lu": {
+   "avant": 19,
+   "apres": 10,
+   "serveur": 5,
+   "payante": 4
+  },
+  "mo": {
+   "avant": 7,
+   "apres": 6,
+   "serveur": 1
+  },
+  "mw": {
+   "avant": 1,
+   "apres": 1
+  },
+  "my": {
+   "avant": 6,
+   "apres": 6
+  },
+  "mv": {
+   "avant": 11,
+   "apres": 10,
+   "serveur": 1
+  },
+  "ml": {
+   "avant": 5,
+   "apres": 4,
+   "serveur": 1
+  },
+  "mt": {
+   "avant": 7,
+   "apres": 2,
+   "serveur": 5
+  },
+  "mq": {
+   "avant": 6,
+   "apres": 6
+  },
+  "mr": {
+   "avant": 2,
+   "apres": 2
+  },
+  "mu": {
+   "avant": 2,
+   "apres": 1,
+   "payante": 1
+  },
+  "mx": {
+   "avant": 183,
+   "apres": 145,
+   "serveur": 17,
+   "payante": 21
+  },
+  "md": {
+   "avant": 29,
+   "apres": 21,
+   "payante": 4,
+   "serveur": 4
+  },
+  "mc": {
+   "avant": 7,
+   "apres": 2,
+   "serveur": 5
+  },
+  "mn": {
+   "avant": 38,
+   "apres": 38
+  },
+  "me": {
+   "avant": 7,
+   "apres": 6,
+   "serveur": 1
+  },
+  "ma": {
+   "avant": 17,
+   "apres": 9,
+   "serveur": 8
+  },
+  "mz": {
+   "avant": 7,
+   "apres": 6,
+   "serveur": 1
+  },
+  "mm": {
+   "avant": 18,
+   "apres": 13,
+   "serveur": 5
+  },
+  "na": {
+   "avant": 2,
+   "apres": 2
+  },
+  "np": {
+   "avant": 19,
+   "apres": 17,
+   "serveur": 2
+  },
+  "nl": {
+   "avant": 160,
+   "apres": 149,
+   "payante": 11
+  },
+  "nc": {
+   "avant": 1,
+   "apres": 1
+  },
+  "nz": {
+   "avant": 28,
+   "apres": 22,
+   "payante": 3,
+   "serveur": 3
+  },
+  "ni": {
+   "avant": 20,
+   "apres": 17,
+   "serveur": 2,
+   "payante": 1
+  },
+  "ne": {
+   "avant": 6,
+   "apres": 6
+  },
+  "ng": {
+   "avant": 57,
+   "apres": 57
+  },
+  "kp": {
+   "avant": 4,
+   "apres": 4
+  },
+  "mk": {
+   "avant": 31,
+   "apres": 24,
+   "payante": 5,
+   "serveur": 2
+  },
+  "no": {
+   "avant": 88,
+   "apres": 80,
+   "payante": 4,
+   "serveur": 4
+  },
+  "om": {
+   "avant": 6,
+   "apres": 6
+  },
+  "pk": {
+   "avant": 105,
+   "apres": 60,
+   "serveur": 42,
+   "payante": 3
+  },
+  "ps": {
+   "avant": 21,
+   "apres": 21
+  },
+  "pa": {
+   "avant": 29,
+   "apres": 15,
+   "serveur": 7,
+   "payante": 7
+  },
+  "pg": {
+   "avant": 1,
+   "apres": 1
+  },
+  "py": {
+   "avant": 106,
+   "apres": 59,
+   "serveur": 28,
+   "payante": 19
+  },
+  "pe": {
+   "avant": 225,
+   "apres": 150,
+   "serveur": 52,
+   "payante": 23
+  },
+  "ph": {
+   "avant": 18,
+   "apres": 16,
+   "serveur": 1,
+   "payante": 1
+  },
+  "pl": {
+   "avant": 137,
+   "apres": 80,
+   "serveur": 30,
+   "payante": 27
+  },
+  "pt": {
+   "avant": 234,
+   "apres": 190,
+   "payante": 24,
+   "serveur": 13,
+   "interdite": 2,
+   "double": 5
+  },
+  "pr": {
+   "avant": 27,
+   "apres": 26,
+   "serveur": 1
+  },
+  "qa": {
+   "avant": 44,
+   "apres": 10,
+   "payante": 33,
+   "serveur": 1
+  },
+  "cg": {
+   "avant": 5,
+   "apres": 4,
+   "serveur": 1
+  },
+  "ro": {
+   "avant": 248,
+   "apres": 158,
+   "serveur": 41,
+   "payante": 49
+  },
+  "ru": {
+   "avant": 453,
+   "apres": 249,
+   "serveur": 156,
+   "payante": 18,
+   "interdite": 30
+  },
+  "rw": {
+   "avant": 8,
+   "apres": 5,
+   "serveur": 3
+  },
+  "re": {
+   "avant": 1,
+   "apres": 1
+  },
+  "kn": {
+   "avant": 3,
+   "apres": 3
+  },
+  "lc": {
+   "avant": 2,
+   "apres": 2
+  },
+  "vc": {
+   "avant": 1,
+   "apres": 1
+  },
+  "ws": {
+   "avant": 1,
+   "apres": 1
+  },
+  "sm": {
+   "avant": 4,
+   "apres": 3,
+   "payante": 1
+  },
+  "sa": {
+   "avant": 59,
+   "apres": 53,
+   "payante": 1,
+   "serveur": 5
+  },
+  "sn": {
+   "avant": 16,
+   "apres": 16
+  },
+  "rs": {
+   "avant": 39,
+   "apres": 30,
+   "payante": 2,
+   "serveur": 7
+  },
+  "sl": {
+   "avant": 1,
+   "apres": 1
+  },
+  "sg": {
+   "avant": 11,
+   "apres": 9,
+   "payante": 1,
+   "serveur": 1
+  },
+  "sx": {
+   "avant": 6,
+   "apres": 6
+  },
+  "sk": {
+   "avant": 97,
+   "apres": 30,
+   "serveur": 37,
+   "payante": 30
+  },
+  "si": {
+   "avant": 18,
+   "apres": 13,
+   "payante": 5
+  },
+  "so": {
+   "avant": 8,
+   "apres": 8
+  },
+  "za": {
+   "avant": 23,
+   "apres": 22,
+   "serveur": 1
+  },
+  "kr": {
+   "avant": 73,
+   "apres": 66,
+   "serveur": 7
+  },
+  "es": {
+   "avant": 736,
+   "apres": 554,
+   "serveur": 19,
+   "double": 152,
+   "payante": 10,
+   "interdite": 1
+  },
+  "lk": {
+   "avant": 22,
+   "apres": 21,
+   "payante": 1
+  },
+  "sd": {
+   "avant": 5,
+   "apres": 2,
+   "serveur": 3
+  },
+  "sr": {
+   "avant": 2,
+   "apres": 2
+  },
+  "se": {
+   "avant": 131,
+   "apres": 100,
+   "payante": 18,
+   "serveur": 13
+  },
+  "ch": {
+   "avant": 123,
+   "apres": 102,
+   "serveur": 11,
+   "payante": 9,
+   "interdite": 1
+  },
+  "sy": {
+   "avant": 12,
+   "apres": 10,
+   "serveur": 2
+  },
+  "tw": {
+   "avant": 31,
+   "apres": 21,
+   "payante": 3,
+   "serveur": 7
+  },
+  "tj": {
+   "avant": 14,
+   "apres": 11,
+   "serveur": 3
+  },
+  "tz": {
+   "avant": 8,
+   "apres": 6,
+   "serveur": 2
+  },
+  "th": {
+   "avant": 73,
+   "apres": 66,
+   "payante": 1,
+   "serveur": 6
+  },
+  "tg": {
+   "avant": 11,
+   "apres": 10,
+   "serveur": 1
+  },
+  "tt": {
+   "avant": 8,
+   "apres": 8
+  },
+  "tn": {
+   "avant": 9,
+   "apres": 4,
+   "serveur": 5
+  },
+  "tr": {
+   "avant": 172,
+   "apres": 154,
+   "serveur": 8,
+   "payante": 10
+  },
+  "tm": {
+   "avant": 8,
+   "apres": 8
+  },
+  "ug": {
+   "avant": 27,
+   "apres": 27
+  },
+  "ua": {
+   "avant": 155,
+   "apres": 111,
+   "serveur": 32,
+   "payante": 11,
+   "interdite": 1
+  },
+  "ae": {
+   "avant": 39,
+   "apres": 21,
+   "serveur": 9,
+   "payante": 9
+  },
+  "uk": {
+   "avant": 274,
+   "apres": 244,
+   "payante": 18,
+   "serveur": 12
+  },
+  "us": {
+   "avant": 1556,
+   "apres": 1394,
+   "serveur": 71,
+   "payante": 89,
+   "interdite": 2
+  },
+  "uy": {
+   "avant": 52,
+   "apres": 11,
+   "serveur": 20,
+   "payante": 21
+  },
+  "uz": {
+   "avant": 8,
+   "apres": 6,
+   "serveur": 2
+  },
+  "va": {
+   "avant": 4,
+   "apres": 2,
+   "payante": 1,
+   "serveur": 1
+  },
+  "ve": {
+   "avant": 115,
+   "apres": 65,
+   "serveur": 30,
+   "payante": 20
+  },
+  "vn": {
+   "avant": 114,
+   "apres": 104,
+   "payante": 4,
+   "serveur": 6
+  },
+  "eh": {
+   "avant": 2,
+   "apres": 1,
+   "serveur": 1
+  },
+  "ye": {
+   "avant": 8,
+   "apres": 4,
+   "serveur": 4
+  },
+  "zw": {
+   "avant": 1,
+   "apres": 1
+  }
+ }
+}

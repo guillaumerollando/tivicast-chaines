@@ -1,0 +1,37 @@
+name: Listes de chaînes
+on:
+  schedule:
+    - cron: "17 3 * * *"   # chaque nuit
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: listes
+jobs:
+  listes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 construire.py site
+      - run: cp accueil.html site/index.html
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: pages
+        uses: actions/deploy-pages@v4
+      # GitHub arrête les tâches de nuit d'un dépôt sans activité pendant 60 jours : le rapport de la semaine en fait une.
+      - run: |
+          [ "$(date +%u)" = 1 ] || exit 0
+          cp site/rapport.json rapport.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rapport.json
+          git diff --cached --quiet || { git commit -m "Rapport de la semaine"; git push; }

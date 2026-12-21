@@ -1,0 +1,12 @@
+# Chaînes gratuites à garder dans tous les cas, même sur un serveur mis de côté : « xx: expression ».
+fr: ^(tf1|tf1 series films|france ?[2345]( .*)?|france ?3 .*|france ?info.*|franceinfo.*|la ?1ere.*|.* la 1ere|m6|w9|tmc|tfx|6ter|gulli|lci|bfm.*|rmc (decouverte|story|life)|cnews|cstar|cherie 25|arte|l.?equipe.*|lcp.*|public senat.*|novo ?19|t18|tv5 ?monde.*|france 24.*|euronews.*)$
+be: ^(la une|la deux|tipik|la trois|rtl ?tvi.*|een|vrt.*|canvas|ketnet|vtm.*|play ?[4-7]|ln24|arte.*)$
+ch: ^(rts.*|srf.*|rsi.*|tele ?zuri.*|3\+|4\+|5\+|6\+|7\+)$
+de: ^(das erste|ard.*|one|zdf.*|3sat|arte|phoenix|tagesschau.*|kika.*|wdr.*|ndr.*|mdr.*|swr.*|br .*|hr.?fernsehen|rbb.*|sr fernsehen|dw.*|welt.*|n-?tv.*|sport ?1|dmax|tele ?5|eurosport 1|sky sport news.*|deluxe music.*)$
+es: ^(la ?[12]( .*)?|24 ?h.*|canal 24.*|clan.*|teledeporte|antena 3.*|cuatro.*|telecinco.*|lasexta.*|neox|nova|mega|atreseries|fdf|energy|divinity|boing|be mad.*|trece.*|dmax|gol( play)?|dkiss|ten|real madrid.*)$
+it: ^(rai.*|canale 5|italia 1|rete 4|la ?7.*|la ?5|tv ?8|nove|iris|cielo|sky tg ?24.*|real time|dmax|giallo|focus|top crime|boing|cartoonito|k2|frisbee|super!|20|italia 2|mediaset.*|tgcom ?24)$
+uk: ^(bbc .*|itv.*|channel 4.*|e4.*|film ?4.*|more ?4.*|4seven|channel 5|5.*|sky news.*|sky mix|dave|drama|yesterday|really|quest.*|s4c|stv.*|gb news|talk ?tv)$
+us: ^(abc.*|cbs.*|nbc.*|fox|fox \d+.*|pbs.*|the cw|cw.*|ion.*|telemundo.*|univision.*|c-?span.*|metv.*|grit|laff|court tv|bounce.*)$
+br: ^(globo|tv globo.*|sbt.*|record( tv)?( .*)?|band|band .*|rede ?tv.*|tv cultura.*|tv brasil.*)$
+pt: ^(rtp.*|sic|sic noticias|tvi|cnn portugal|cmtv|porto canal|canal parlamento|artv.*)$
+in: ^(zee (24.*|.*news|bharat|delhi.*|punjab.*|rajasthan|madhya.*|bihar.*)|asianet .*news.*)$

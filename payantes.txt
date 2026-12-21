@@ -1,0 +1,127 @@
+# Chaînes payantes : une expression par ligne, comparée au nom de la chaîne sans accents ni majuscules.
+# « xx: » devant = seulement pour ce pays (code du fichier). Une chaîne d'un service gratuit connu (Pluto TV,
+# Samsung TV Plus, Plex…) n'est jamais retirée. Exceptions dans gratuites.txt.
+
+# Partout
+\bbein\b
+\bcanal ?\+
+\bcine ?\+
+\bsky (sport|cinema|atlantic|max|showcase|crime|documentaries|nature|arts|comedy|witness|uno|serie|one|krimi|replay)
+\bdazn\b
+\bespn ?\d?\b
+\bespn (deportes|extra|premium|brasil)
+\bhbo\b
+\bcinemax\b
+\bshowtime\b
+\bstarz\b
+\beurosport\b
+\bsetanta\b
+\bsupersport\b
+\bviaplay\b
+\bpremier sports\b
+\barena sport
+\bnova sport
+\beleven sports?\b
+\bdisney (channel|junior|xd|jr)
+\bdiscovery( channel| science| turbo| home| life| family| world| theater| h&h)?$
+\banimal planet\b
+\bnat(ional)? geo
+\bnickelodeon\b
+\bnick ?(jr|junior|toons|music)\b
+\bnicktoons\b
+\bcartoon network\b
+\bcartoonito\b
+\bboomerang\b
+\bcomedy central\b
+\bparamount network\b
+\bwarner (tv|channel)
+\bsyfy\b
+\baxn\b
+\bfx(x|m| movie)?$
+\bhistory( channel| 2)?$
+\bviasat\b
+\bmezzo\b
+\bfilmbox\b
+\btrace (urban|africa)\b
+\bcrime \+? ?investigation
+\bcinemania\b
+\bstar (channel|life|movies|sports|gold|plus)\b
+\bfox (sports|life|crime|comedy|movies)
+
+# France
+fr: \brmc sport
+fr: ^ocs\b
+fr: ^tcm\b
+fr: ^13e(me)? rue
+fr: ^ab ?1\b
+fr: ^action\b
+fr: ^crime district
+fr: ^paris premiere
+fr: ^rtl ?9
+fr: ^sci-?fi
+fr: ^serie club
+fr: ^teva\b
+fr: ^tv ?breizh
+fr: ^mangas\b
+fr: ^animaux\b
+fr: ^automoto
+fr: ^chasse (&|et) peche
+fr: ^histoire tv
+fr: ^mgg tv
+fr: ^motorvision
+fr: ^my ?zen
+fr: ^science (&|et) vie
+fr: ^toute l.?histoire
+fr: ^ushuaia
+fr: ^m6 ?music
+fr: ^melody\b
+fr: ^mtv\b
+fr: ^planete ?\+
+fr: ^polar ?\+
+fr: ^teletoon
+fr: ^piwi
+fr: ^tiji\b
+fr: ^infosport
+fr: ^golf ?\+
+fr: ^ginx\b
+fr: ^chronicle
+
+# États-Unis et Canada (câble)
+us: ^(a&e|amc|bet|bravo|cnbc|cnn|e!|fox news( channel)?|fox business|fs1|fs2|freeform|fyi|hallmark (channel|mystery|drama).*|hgtv|food network|hln|ifc|lifetime( movies)?|lmn|mlb network|msnbc|ms now|mtv|nba tv|nbcsn|nfl network|nfl redzone|nhl network|oxygen|sundance ?tv|tbs|tcm|tlc|tnt|tru ?tv|tv land|usa network|vh1|we tv|golf channel|big ten network|sec network|acc network|tennis channel|willow|oan plus|epix|mgm\+.*|the movie channel|cooking channel|science channel|investigation discovery|destination america|american heroes channel|motor ?trend)( (east|west))?$
+ca: ^(tsn ?\d?|sportsnet.*|rds ?\d?|tva sports ?\d?|crave ?\d?|super ecran ?\d?|cnn|ytv|teletoon|treehouse|w network|showcase|slice|hgtv|food network|history|a&e|amc|tlc|addik ?tv|canal d|canal vie|vrak|z ?tele|series ?\+|historia|much|ctv (comedy|drama|sci-fi).*)$
+
+# Royaume-Uni et Irlande
+uk: ^(tnt sports.*|bt sport.*|sky (?!news|mix).*|gold|alibi|w|mtv|mtv .*|now .*|tlc|premier sports.*|lfctv|mutv|racing tv|eden)$
+
+# Allemagne, Autriche, Suisse
+(de|at|ch): ^(sky (?!sport news).*|sat\.? ?1 (gold|emotions).*|prosieben fun|kabel eins classics|rtl (crime|living|passion)|geo television|13th street|syfy|romance tv|heimatkanal|sport1\+|sportdigital.*|motorvision.*|kinowelt.*|silverline|jukebox|spiegel geschichte|curiosity channel|universal tv|tnt (serie|film|comedy)|warner tv.*|mtv|auto motor und sport|bon gusto|n-tv austria)$
+
+# Espagne
+es: ^(movistar.*|m\+ .*|laliga tv.*|calle 13|syfy|amc|canal hollywood|somos|sundance|xtrm|dark|odisea|canal cocina|canal decasa|cosmo|tcm|tnt|comedy central|mtv.*|real madrid tv premium|barca tv|gol play premium|vamos|#0.*|#vamos.*)$
+
+# Italie, Portugal
+it: ^(sky (?!tg ?24).*|dazn.*|mtv|gambero rosso|inter tv|milan tv|caccia (&|e) pesca|lazio style.*|classica( hd)?)$
+pt: ^(sport tv.*|benfica tv.*|btv ?\d?|tvcine.*|canal hollywood|canal panda|panda .*|biggs|sic (radical|mulher|caras|k)|tvi (reality|ficcao)|odisseia|syfy|amc|mtv.*|globo( portugal)?)$
+
+# Brésil et Amérique latine
+br: ^(premiere.*|sportv ?\d?|telecine.*|combate|multishow|gnt|viva|megapix|canal brasil|off|bis|globo ?news|gloob.*|universal tv|studio universal|tnt.*|space|tcm|tbs|a&e|lifetime|amc|mtv.*|tlc|food network|hgtv|cnn brasil|bandsports|futura)$
+(ar|cl|co|pe|mx|uy|ec|bo|py|ve|cr|gt|hn|sv|ni|pa|do): ^(tnt.*|tyc sports.*|win sports.*|space|tcm|tbs|i\.?sat|a&e|lifetime|amc|universal.*|studio universal|tlc|golden.*|de pelicula.*|telehit.*|bandamax|distrito comedia|unicable|tudn|afizzionados|mtv.*|cnn en espanol|cinecanal|europa europa|film ?& ?arts|cinelatino|pasiones|directv.*|dsports.*|claro sports premium|e!|vh1|sony channel|food network|hgtv)$
+
+# Reste de l'Europe
+nl: ^(ziggo sport.*|film1.*|espn.*|24kitchen|rtl (lounge|crime|z extra)|mtv.*|tlc|canal\+.*)$
+be: ^(voosport.*|voo ?sport.*|proximus.*|pickx.*|be ?1|be cine|be series|play sports.*|streamz.*|ab3 premium|mtv.*)$
+pl: ^(canal\+.*|polsat sport.*|polsat (film|cafe|play|doku|jimjam).*|tvn (turbo|style|24.*)|kino polska|ale kino.*|eleven.*|axn.*|minimini.*|tele5 premium|bbc (earth|brit|lifestyle|first)|hbo.*|cinemax.*|mtv.*|tlc|tvp sport premium)$
+(se|no|dk|fi): ^(c more.*|v (film|series|sport).*|tv4 (hockey|fotboll|sport).*|tv ?3\+?( sport| max| puls)?|tv ?2 (sport|zulu|charlie|fri).*|kanal ?(9|11)|mtv.*|tlc|bbc nordic.*|sf-kanalen)$
+(ro|hu|cz|sk|bg|rs|hr|ba|si|mk|me|al): ^(digi (sport|animal|life|world|4k).*|orange sport.*|prima sport.*|pro (arena|cinema|gold|x)|film cafe|diva|bbc (earth|first)|spektrum.*|minimax|megamax|jimjam|film(\+|mania|plus|now).*|o2 (tv )?sport.*|canal\+ sport.*|cs (film|horror|mystery).*|diema sport.*|max sport.*|sport ?klub.*|pickbox.*|cinestar.*|tring .*|supersport.*|mtv.*|tlc|tnt|amc.*|tv1000.*)$
+tr: ^(s sport.*|tivibu.*|d-?smart.*|spor smart.*|movie ?smart.*|tlc premium|sinema tv.*|dizi ?smart.*|minika premium)$
+gr: ^(cosmote.*|nova(sports|cinema).*|village cinema)$
+(ru|ua|by|kz|md): ^(match! (premer|premier|futbol|football).*|матч! ?(премьер|футбол).*|kinohit|kinopremiera|kinosemya|megogo.*|setanta.*|tv1000.*|amedia.*|okko.*|viju.*)$
+
+# Asie, Océanie, Moyen-Orient, Afrique
+(in|pk|bd|lk|np): ^(star .*|sony (?!yay).*|colors.*|zee (?!news|business).*|sun tv.*|gemini.*|asianet.*|&(tv|pictures|prive|flix|xplor).*|ten sports.*|willow.*|sports18.*|hungama.*|pogo|discovery.*|tlc|romedy.*|mn(x|\+)|movies now|a sports|ptv sports premium)$
+(id|my|sg|th|ph|vn|hk|tw): ^(astro .*|mola.*|hits.*|tvn( movies| asia)?|kix|thrill|celestial.*|true ?(sport|visions).*|spotv.*|vtvcab.*|k\+.*|vie dramas|tap .*|cinema one|myx|pba rush|axn.*|warner.*|blue ant.*|rock (entertainment|action).*|now (sports|baogu).*|tvbs-?g|videoland.*|hollywood( movies)?)$
+(au|nz): ^(fox (sports|cricket|league|footy).*|foxtel.*|sky sport.*|sky (movies|box office|cinema).*|kayo.*|main event|espn.*|mtv.*|bbc (first|earth)|lifestyle.*|arena|binge.*)$
+(jp|kr|cn): ^(wowow.*|j sports.*|star channel.*|gaora.*|nittele g\+|at-x|animax|kids station|movie plus|nihon eiga.*|spotv.*|ocn.*|tvn.*|catchon.*|super action|cctv-?(风云|第一剧场|怀旧|央视文化).*)$
+(sa|ae|eg|qa|kw|bh|om|jo|lb|iq|sy|ma|dz|tn|ly|sd|ye|ps): ^(osn.*|ssc.*|art .*|alkass.*|ad sports premium.*|rotana premium|myhd.*|on time sports.*|thmanyah.*|mbc (\+|plus) .*)$
+(il): ^(hot .*|yes .*|sport ?[1-5]( hd)?|one ?2?)$
+(za|ng|ke|gh|tz|ug|zm|zw|na|bw|mz|ao|cm|ci|sn): ^(m-?net.*|mzansi.*|africa magic.*|supersport.*|kyknet.*|1magic|dstv.*|startimes.*|novelas\+?|nollywoodtv.*|canal\+.*|telemundo africa|zee world|rok ?\d?)$

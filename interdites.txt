@@ -1,0 +1,7 @@
+# Chaînes dont la diffusion est interdite dans l'Union européenne (règlement 833/2014, article 2 septies).
+^rt( (france|news|english|uk|germany|de|deutsch|en espanol|spanish|arabic|america|balkan|documentary|doc|india).*)?$
+^sputnik
+^(rossi[iy]a|russia)[ -]?(1|24|rtr|k)?\b
+^rtr[ -]?planeta
+^(pervyi|perviy|channel one russia|первый канал|россия)
+^(ntv mir|нтв|ntv \(russia|ren ?tv|рен тв|tv ?centr$|твц|zvezda|звезда|spas|спас|tsargrad|царьград|5 kanal|пятый канал)
