@@ -1,6 +1,6 @@
 # tivicast-chaines
 
-Listes de chaînes de télé **gratuites**, une par pays, refaites chaque nuit pour [Tivicast](https://github.com/guillaumerollando/universal-tv-cast)
+Listes de chaînes de télé **gratuites**, une par pays, refaites chaque nuit pour [Tivicast](https://github.com/guillaumerollando/tivicast)
 et tout lecteur qui lit le format M3U :
 
 `https://guillaumerollando.github.io/tivicast-chaines/countries/fr.m3u` (remplacer `fr` par le code du pays ; `uk` pour le Royaume-Uni)
