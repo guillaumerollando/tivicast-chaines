@@ -1,28 +1,28 @@
 {
- "date": "2026-12-21",
- "chaines": 9673,
+ "date": "2026-12-28",
+ "chaines": 9621,
  "pays": {
   "af": {
-   "avant": 26,
-   "apres": 25,
+   "avant": 28,
+   "apres": 27,
    "serveur": 1
   },
   "al": {
-   "avant": 25,
-   "apres": 15,
-   "serveur": 8,
-   "payante": 2
+   "avant": 23,
+   "apres": 16,
+   "payante": 1,
+   "serveur": 6
   },
   "dz": {
-   "avant": 19,
+   "avant": 8,
    "apres": 7,
-   "serveur": 12
+   "serveur": 1
   },
   "ad": {
-   "avant": 9,
+   "avant": 8,
    "apres": 6,
-   "serveur": 2,
-   "payante": 1
+   "payante": 1,
+   "serveur": 1
   },
   "ao": {
    "avant": 3,
@@ -33,10 +33,10 @@
    "apres": 1
   },
   "ar": {
-   "avant": 213,
+   "avant": 212,
    "apres": 163,
    "serveur": 27,
-   "payante": 23
+   "payante": 22
   },
   "am": {
    "avant": 4,
@@ -47,30 +47,29 @@
    "apres": 12
   },
   "au": {
-   "avant": 79,
-   "apres": 72,
+   "avant": 72,
+   "apres": 66,
    "payante": 4,
-   "serveur": 3
+   "serveur": 2
   },
   "at": {
-   "avant": 101,
-   "apres": 90,
-   "serveur": 5,
-   "payante": 6
+   "avant": 92,
+   "apres": 83,
+   "payante": 5,
+   "serveur": 4
   },
   "az": {
-   "avant": 8,
-   "apres": 7,
-   "serveur": 1
+   "avant": 21,
+   "apres": 15,
+   "serveur": 6
   },
   "bs": {
    "avant": 4,
    "apres": 4
   },
   "bh": {
-   "avant": 6,
-   "apres": 4,
-   "serveur": 2
+   "avant": 5,
+   "apres": 5
   },
   "bd": {
    "avant": 37,
@@ -83,16 +82,16 @@
    "apres": 1
   },
   "by": {
-   "avant": 26,
-   "apres": 18,
-   "serveur": 7,
+   "avant": 23,
+   "apres": 19,
+   "serveur": 3,
    "interdite": 1
   },
   "be": {
-   "avant": 49,
-   "apres": 36,
-   "serveur": 5,
-   "payante": 7,
+   "avant": 47,
+   "apres": 35,
+   "serveur": 7,
+   "payante": 4,
    "interdite": 1
   },
   "bz": {
@@ -104,14 +103,14 @@
    "apres": 12
   },
   "bo": {
-   "avant": 127,
+   "avant": 123,
    "apres": 57,
-   "serveur": 47,
-   "payante": 23
+   "serveur": 45,
+   "payante": 21
   },
   "bq": {
-   "avant": 6,
-   "apres": 6
+   "avant": 5,
+   "apres": 5
   },
   "ba": {
    "avant": 19,
@@ -120,10 +119,10 @@
    "serveur": 4
   },
   "br": {
-   "avant": 410,
-   "apres": 304,
-   "serveur": 66,
-   "payante": 40
+   "avant": 357,
+   "apres": 279,
+   "serveur": 56,
+   "payante": 22
   },
   "vg": {
    "avant": 2,
@@ -134,10 +133,10 @@
    "apres": 2
   },
   "bg": {
-   "avant": 90,
+   "avant": 87,
    "apres": 21,
    "serveur": 35,
-   "payante": 34
+   "payante": 31
   },
   "bf": {
    "avant": 6,
@@ -157,9 +156,9 @@
    "apres": 19
   },
   "ca": {
-   "avant": 269,
+   "avant": 268,
    "apres": 239,
-   "serveur": 24,
+   "serveur": 23,
    "payante": 5,
    "interdite": 1
   },
@@ -172,31 +171,31 @@
    "apres": 1
   },
   "cl": {
-   "avant": 226,
-   "apres": 181,
-   "serveur": 28,
+   "avant": 224,
+   "apres": 180,
+   "serveur": 27,
    "payante": 17
   },
   "cn": {
-   "avant": 158,
-   "apres": 78,
-   "serveur": 79,
+   "avant": 159,
+   "apres": 80,
+   "serveur": 78,
    "payante": 1
   },
   "co": {
-   "avant": 173,
+   "avant": 168,
    "apres": 87,
-   "serveur": 60,
-   "payante": 26
+   "serveur": 57,
+   "payante": 24
   },
   "cr": {
-   "avant": 66,
+   "avant": 65,
    "apres": 56,
-   "serveur": 10
+   "serveur": 9
   },
   "hr": {
-   "avant": 29,
-   "apres": 14,
+   "avant": 28,
+   "apres": 13,
    "payante": 5,
    "serveur": 10
   },
@@ -210,16 +209,16 @@
    "apres": 6
   },
   "cy": {
-   "avant": 21,
+   "avant": 20,
    "apres": 15,
-   "payante": 3,
+   "payante": 2,
    "serveur": 3
   },
   "cz": {
-   "avant": 110,
-   "apres": 29,
-   "payante": 43,
-   "serveur": 38
+   "avant": 106,
+   "apres": 27,
+   "payante": 40,
+   "serveur": 39
   },
   "cd": {
    "avant": 18,
@@ -227,31 +226,30 @@
    "serveur": 8
   },
   "dk": {
-   "avant": 112,
-   "apres": 110,
-   "payante": 2
+   "avant": 110,
+   "apres": 110
   },
   "do": {
-   "avant": 254,
-   "apres": 239,
+   "avant": 253,
+   "apres": 238,
    "serveur": 11,
    "payante": 4
   },
   "ec": {
-   "avant": 125,
-   "apres": 70,
-   "serveur": 30,
-   "payante": 25
+   "avant": 121,
+   "apres": 68,
+   "serveur": 29,
+   "payante": 24
   },
   "eg": {
-   "avant": 33,
+   "avant": 21,
    "apres": 17,
-   "serveur": 16
+   "serveur": 4
   },
   "sv": {
-   "avant": 36,
-   "apres": 28,
-   "serveur": 8
+   "avant": 33,
+   "apres": 26,
+   "serveur": 7
   },
   "gq": {
    "avant": 2,
@@ -262,26 +260,26 @@
    "apres": 2
   },
   "ee": {
-   "avant": 24,
+   "avant": 23,
    "apres": 18,
-   "payante": 4,
-   "serveur": 2
+   "serveur": 2,
+   "payante": 3
   },
   "et": {
    "avant": 4,
    "apres": 4
   },
   "fi": {
-   "avant": 24,
-   "apres": 7,
-   "payante": 8,
-   "serveur": 9
+   "avant": 22,
+   "apres": 10,
+   "serveur": 6,
+   "payante": 6
   },
   "fr": {
-   "avant": 246,
-   "apres": 161,
-   "payante": 57,
-   "serveur": 27,
+   "avant": 223,
+   "apres": 160,
+   "payante": 38,
+   "serveur": 24,
    "interdite": 1
   },
   "gf": {
@@ -303,10 +301,10 @@
    "payante": 2
   },
   "de": {
-   "avant": 282,
-   "apres": 253,
+   "avant": 280,
+   "apres": 252,
    "serveur": 9,
-   "payante": 19,
+   "payante": 18,
    "interdite": 1
   },
   "gh": {
@@ -315,10 +313,10 @@
    "serveur": 1
   },
   "gr": {
-   "avant": 77,
+   "avant": 76,
    "apres": 72,
-   "payante": 3,
-   "serveur": 2
+   "serveur": 2,
+   "payante": 2
   },
   "gp": {
    "avant": 5,
@@ -330,8 +328,8 @@
    "serveur": 1
   },
   "gt": {
-   "avant": 67,
-   "apres": 56,
+   "avant": 65,
+   "apres": 54,
    "serveur": 11
   },
   "gg": {
@@ -353,55 +351,54 @@
    "payante": 1
   },
   "hn": {
-   "avant": 82,
+   "avant": 84,
    "apres": 73,
-   "serveur": 9
+   "serveur": 11
   },
   "hk": {
-   "avant": 18,
+   "avant": 25,
    "apres": 10,
-   "serveur": 7,
-   "payante": 1
+   "serveur": 12,
+   "payante": 3
   },
   "hu": {
-   "avant": 164,
+   "avant": 162,
    "apres": 69,
-   "payante": 35,
+   "payante": 33,
    "serveur": 60
   },
   "is": {
-   "avant": 5,
-   "apres": 4,
-   "payante": 1
+   "avant": 4,
+   "apres": 4
   },
   "in": {
-   "avant": 823,
-   "apres": 782,
+   "avant": 827,
+   "apres": 783,
    "serveur": 13,
-   "payante": 27,
+   "payante": 30,
    "interdite": 1
   },
   "id": {
-   "avant": 177,
+   "avant": 176,
    "apres": 138,
    "serveur": 36,
-   "payante": 3
+   "payante": 2
   },
   "ir": {
-   "avant": 157,
-   "apres": 151,
-   "serveur": 6
+   "avant": 159,
+   "apres": 158,
+   "serveur": 1
   },
   "iq": {
-   "avant": 58,
-   "apres": 56,
+   "avant": 55,
+   "apres": 53,
    "serveur": 2
   },
   "ie": {
-   "avant": 59,
-   "apres": 43,
-   "payante": 11,
-   "serveur": 5
+   "avant": 54,
+   "apres": 44,
+   "payante": 4,
+   "serveur": 6
   },
   "il": {
    "avant": 76,
@@ -410,14 +407,14 @@
    "payante": 2
   },
   "it": {
-   "avant": 381,
-   "apres": 319,
-   "serveur": 23,
-   "payante": 39
+   "avant": 359,
+   "apres": 315,
+   "serveur": 24,
+   "payante": 20
   },
   "ci": {
-   "avant": 20,
-   "apres": 19,
+   "avant": 19,
+   "apres": 18,
    "serveur": 1
   },
   "jm": {
@@ -425,80 +422,78 @@
    "apres": 8
   },
   "jp": {
-   "avant": 17,
-   "apres": 13,
+   "avant": 16,
+   "apres": 12,
    "serveur": 3,
    "payante": 1
   },
   "jo": {
-   "avant": 21,
-   "apres": 14,
-   "serveur": 7
+   "avant": 19,
+   "apres": 13,
+   "serveur": 6
   },
   "kz": {
-   "avant": 35,
-   "apres": 17,
-   "serveur": 18
-  },
-  "ke": {
-   "avant": 41,
-   "apres": 41
-  },
-  "xk": {
-   "avant": 13,
-   "apres": 11,
+   "avant": 20,
+   "apres": 18,
    "serveur": 2
   },
+  "ke": {
+   "avant": 38,
+   "apres": 38
+  },
+  "xk": {
+   "avant": 11,
+   "apres": 11
+  },
   "kw": {
-   "avant": 15,
-   "apres": 12,
-   "serveur": 3
+   "avant": 12,
+   "apres": 12
   },
   "kg": {
-   "avant": 8,
-   "apres": 3,
+   "avant": 9,
+   "apres": 4,
    "serveur": 5
   },
   "la": {
-   "avant": 11,
-   "apres": 10,
+   "avant": 10,
+   "apres": 9,
    "serveur": 1
   },
   "lv": {
-   "avant": 21,
+   "avant": 19,
    "apres": 12,
-   "payante": 5,
-   "serveur": 4
+   "payante": 4,
+   "serveur": 3
   },
   "lb": {
    "avant": 31,
-   "apres": 26,
-   "serveur": 5
+   "apres": 27,
+   "serveur": 4
   },
   "ly": {
    "avant": 6,
    "apres": 6
   },
   "li": {
-   "avant": 4,
+   "avant": 3,
    "apres": 1,
-   "payante": 3
+   "payante": 2
   },
   "lt": {
-   "avant": 21,
+   "avant": 20,
    "apres": 14,
-   "payante": 5,
+   "payante": 4,
    "serveur": 2
   },
   "lu": {
-   "avant": 19,
+   "avant": 17,
    "apres": 10,
    "serveur": 5,
-   "payante": 4
+   "payante": 2
   },
   "mo": {
-   "avant": 7,
-   "apres": 5,
+   "avant": 6,
+   "apres": 4,
    "serveur": 2
   },
   "mw": {
@@ -538,10 +533,10 @@
    "payante": 1
   },
   "mx": {
-   "avant": 183,
-   "apres": 145,
-   "serveur": 17,
-   "payante": 21
+   "avant": 181,
+   "apres": 144,
+   "serveur": 15,
+   "payante": 22
   },
   "md": {
    "avant": 29,
@@ -565,9 +560,9 @@
    "serveur": 1
   },
   "ma": {
-   "avant": 17,
+   "avant": 13,
    "apres": 9,
-   "serveur": 8
+   "serveur": 4
   },
   "mz": {
    "avant": 7,
@@ -589,19 +584,20 @@
    "serveur": 2
   },
   "nl": {
-   "avant": 160,
-   "apres": 149,
-   "payante": 11
+   "avant": 153,
+   "apres": 148,
+   "payante": 4,
+   "serveur": 1
   },
   "nc": {
    "avant": 1,
    "apres": 1
   },
   "nz": {
-   "avant": 28,
-   "apres": 22,
+   "avant": 31,
+   "apres": 26,
    "payante": 3,
-   "serveur": 3
+   "serveur": 2
   },
   "ni": {
    "avant": 20,
@@ -628,64 +624,62 @@
    "serveur": 2
   },
   "no": {
-   "avant": 88,
-   "apres": 80,
-   "payante": 4,
-   "serveur": 4
+   "avant": 82,
+   "apres": 81,
+   "serveur": 1
   },
   "om": {
    "avant": 6,
    "apres": 6
   },
   "pk": {
-   "avant": 105,
-   "apres": 60,
-   "serveur": 42,
-   "payante": 3
+   "avant": 74,
+   "apres": 68,
+   "serveur": 4,
+   "payante": 2
   },
   "ps": {
    "avant": 21,
    "apres": 21
   },
   "pa": {
-   "avant": 29,
+   "avant": 28,
    "apres": 15,
    "serveur": 7,
-   "payante": 7
+   "payante": 6
   },
   "pg": {
    "avant": 1,
    "apres": 1
   },
   "py": {
-   "avant": 106,
-   "apres": 59,
+   "avant": 104,
+   "apres": 58,
    "serveur": 28,
-   "payante": 19
+   "payante": 18
   },
   "pe": {
-   "avant": 225,
-   "apres": 150,
-   "serveur": 52,
-   "payante": 23
+   "avant": 221,
+   "apres": 149,
+   "serveur": 51,
+   "payante": 21
   },
   "ph": {
-   "avant": 18,
+   "avant": 17,
    "apres": 15,
-   "serveur": 2,
-   "payante": 1
+   "serveur": 2
   },
   "pl": {
-   "avant": 137,
-   "apres": 80,
-   "serveur": 30,
-   "payante": 27
+   "avant": 118,
+   "apres": 84,
+   "payante": 16,
+   "serveur": 18
   },
   "pt": {
-   "avant": 234,
-   "apres": 190,
-   "payante": 24,
-   "serveur": 13,
+   "avant": 222,
+   "apres": 188,
+   "payante": 16,
+   "serveur": 11,
    "interdite": 2,
    "double": 5
   },
@@ -695,10 +689,9 @@
    "serveur": 1
   },
   "qa": {
-   "avant": 44,
+   "avant": 11,
    "apres": 10,
-   "payante": 33,
-   "serveur": 1
+   "payante": 1
   },
   "cg": {
    "avant": 5,
@@ -706,16 +699,16 @@
    "serveur": 1
   },
   "ro": {
-   "avant": 248,
-   "apres": 158,
-   "serveur": 41,
-   "payante": 49
+   "avant": 244,
+   "apres": 157,
+   "serveur": 43,
+   "payante": 44
   },
   "ru": {
-   "avant": 453,
-   "apres": 244,
-   "serveur": 161,
-   "payante": 18,
+   "avant": 425,
+   "apres": 248,
+   "serveur": 138,
+   "payante": 9,
    "interdite": 30
   },
   "rw": {
@@ -759,9 +752,9 @@
    "apres": 16
   },
   "rs": {
-   "avant": 39,
+   "avant": 38,
    "apres": 26,
-   "payante": 2,
+   "payante": 1,
    "serveur": 11
   },
   "sl": {
@@ -769,8 +762,8 @@
    "apres": 1
   },
   "sg": {
-   "avant": 11,
-   "apres": 9,
+   "avant": 10,
+   "apres": 8,
    "payante": 1,
    "serveur": 1
   },
@@ -779,15 +772,15 @@
    "apres": 6
   },
   "sk": {
-   "avant": 97,
+   "avant": 96,
    "apres": 30,
    "serveur": 37,
-   "payante": 30
+   "payante": 29
   },
   "si": {
-   "avant": 18,
-   "apres": 13,
-   "payante": 5
+   "avant": 15,
+   "apres": 12,
+   "payante": 3
   },
   "so": {
    "avant": 8,
@@ -799,59 +792,58 @@
    "serveur": 1
   },
   "kr": {
-   "avant": 73,
-   "apres": 65,
+   "avant": 72,
+   "apres": 64,
    "serveur": 8
   },
   "es": {
-   "avant": 736,
-   "apres": 554,
-   "serveur": 19,
+   "avant": 714,
+   "apres": 545,
+   "serveur": 15,
    "double": 152,
-   "payante": 10,
+   "payante": 1,
    "interdite": 1
   },
   "lk": {
-   "avant": 22,
-   "apres": 21,
+   "avant": 20,
+   "apres": 19,
    "payante": 1
   },
   "sd": {
-   "avant": 5,
-   "apres": 2,
-   "serveur": 3
+   "avant": 4,
+   "apres": 3,
+   "serveur": 1
   },
   "sr": {
    "avant": 2,
    "apres": 2
   },
   "se": {
-   "avant": 131,
-   "apres": 100,
-   "payante": 18,
-   "serveur": 13
+   "avant": 104,
+   "apres": 103,
+   "serveur": 1
   },
   "ch": {
-   "avant": 123,
-   "apres": 102,
+   "avant": 121,
+   "apres": 101,
    "serveur": 11,
-   "payante": 9,
+   "payante": 8,
    "interdite": 1
   },
   "sy": {
-   "avant": 12,
+   "avant": 11,
    "apres": 10,
-   "serveur": 2
+   "serveur": 1
   },
   "tw": {
-   "avant": 31,
+   "avant": 35,
    "apres": 21,
-   "payante": 3,
-   "serveur": 7
+   "serveur": 10,
+   "payante": 4
   },
   "tj": {
-   "avant": 14,
-   "apres": 11,
+   "avant": 15,
+   "apres": 12,
    "serveur": 3
   },
   "tz": {
@@ -860,9 +852,8 @@
    "serveur": 2
   },
   "th": {
-   "avant": 73,
-   "apres": 66,
-   "payante": 1,
+   "avant": 71,
+   "apres": 65,
    "serveur": 6
   },
   "tg": {
@@ -875,59 +866,57 @@
    "apres": 8
   },
   "tn": {
-   "avant": 9,
-   "apres": 4,
-   "serveur": 5
+   "avant": 4,
+   "apres": 4
   },
   "tr": {
-   "avant": 172,
-   "apres": 154,
+   "avant": 171,
+   "apres": 157,
    "serveur": 8,
-   "payante": 10
+   "payante": 6
   },
   "tm": {
-   "avant": 8,
-   "apres": 8
+   "avant": 9,
+   "apres": 9
   },
   "ug": {
    "avant": 27,
    "apres": 27
   },
   "ua": {
-   "avant": 155,
-   "apres": 111,
-   "serveur": 32,
+   "avant": 151,
+   "apres": 108,
+   "serveur": 31,
    "payante": 11,
    "interdite": 1
   },
   "ae": {
-   "avant": 39,
+   "avant": 23,
    "apres": 21,
-   "serveur": 9,
-   "payante": 9
+   "serveur": 2
   },
   "uk": {
-   "avant": 274,
-   "apres": 244,
-   "payante": 18,
-   "serveur": 12
+   "avant": 264,
+   "apres": 236,
+   "payante": 13,
+   "serveur": 15
   },
   "us": {
-   "avant": 1556,
-   "apres": 1393,
-   "serveur": 72,
-   "payante": 89,
+   "avant": 1535,
+   "apres": 1385,
+   "serveur": 69,
+   "payante": 79,
    "interdite": 2
   },
   "uy": {
-   "avant": 52,
-   "apres": 11,
-   "serveur": 20,
-   "payante": 21
+   "avant": 51,
+   "apres": 10,
+   "serveur": 21,
+   "payante": 20
   },
   "uz": {
-   "avant": 8,
-   "apres": 6,
+   "avant": 9,
+   "apres": 7,
    "serveur": 2
   },
   "va": {
@@ -937,10 +926,10 @@
    "serveur": 1
   },
   "ve": {
-   "avant": 115,
-   "apres": 65,
-   "serveur": 30,
-   "payante": 20
+   "avant": 109,
+   "apres": 63,
+   "serveur": 27,
+   "payante": 19
   },
   "vn": {
    "avant": 114,
@@ -949,154 +938,152 @@
    "serveur": 7
   },
   "eh": {
-   "avant": 2,
-   "apres": 1,
-   "serveur": 1
+   "avant": 1,
+   "apres": 1
   },
   "ye": {
-   "avant": 8,
-   "apres": 4,
-   "serveur": 4
+   "avant": 4,
+   "apres": 4
   },
   "zw": {
    "avant": 1,
    "apres": 1
   },
   "eng": {
-   "avant": 2973,
-   "apres": 2540,
-   "serveur": 222,
-   "payante": 206,
+   "avant": 2877,
+   "apres": 2523,
+   "serveur": 179,
+   "payante": 170,
    "interdite": 5
   },
   "fra": {
-   "avant": 522,
-   "apres": 396,
-   "serveur": 64,
-   "payante": 61,
+   "avant": 490,
+   "apres": 394,
+   "serveur": 54,
+   "payante": 41,
    "interdite": 1
   },
   "spa": {
-   "avant": 2487,
-   "apres": 1996,
-   "serveur": 403,
-   "payante": 87,
+   "avant": 2434,
+   "apres": 1969,
+   "serveur": 389,
+   "payante": 75,
    "interdite": 1
   },
   "deu": {
-   "avant": 326,
-   "apres": 297,
-   "serveur": 13,
-   "payante": 15,
+   "avant": 315,
+   "apres": 288,
+   "serveur": 12,
+   "payante": 14,
    "interdite": 1
   },
   "ita": {
-   "avant": 384,
-   "apres": 320,
-   "serveur": 25,
-   "payante": 39
+   "avant": 361,
+   "apres": 315,
+   "serveur": 26,
+   "payante": 20
   },
   "nld": {
-   "avant": 190,
-   "apres": 177,
-   "payante": 13
+   "avant": 177,
+   "apres": 172,
+   "payante": 4,
+   "serveur": 1
   },
   "por": {
-   "avant": 493,
-   "apres": 355,
-   "serveur": 84,
-   "payante": 54
+   "avant": 427,
+   "apres": 329,
+   "serveur": 65,
+   "payante": 33
   },
   "ara": {
-   "avant": 469,
-   "apres": 320,
-   "serveur": 94,
-   "payante": 54,
+   "avant": 368,
+   "apres": 327,
+   "serveur": 34,
+   "payante": 6,
    "interdite": 1
   },
   "ces": {
-   "avant": 98,
-   "apres": 30,
+   "avant": 94,
+   "apres": 28,
    "payante": 32,
-   "serveur": 36
+   "serveur": 34
   },
   "hin": {
-   "avant": 338,
+   "avant": 341,
    "apres": 313,
    "serveur": 12,
-   "payante": 13
+   "payante": 16
   },
   "ind": {
-   "avant": 174,
-   "apres": 133,
+   "avant": 175,
+   "apres": 134,
    "serveur": 37,
    "payante": 4
   },
   "jpn": {
-   "avant": 21,
-   "apres": 19,
+   "avant": 20,
+   "apres": 18,
    "payante": 1,
    "serveur": 1
   },
   "kor": {
-   "avant": 81,
-   "apres": 72,
+   "avant": 84,
+   "apres": 75,
    "serveur": 9
   },
   "pol": {
-   "avant": 117,
-   "apres": 61,
-   "serveur": 30,
-   "payante": 26
+   "avant": 101,
+   "apres": 66,
+   "payante": 17,
+   "serveur": 18
   },
   "ron": {
-   "avant": 244,
-   "apres": 172,
-   "serveur": 37,
-   "payante": 35
+   "avant": 241,
+   "apres": 171,
+   "serveur": 39,
+   "payante": 31
   },
   "rus": {
-   "avant": 594,
-   "apres": 338,
-   "serveur": 196,
-   "payante": 26,
+   "avant": 551,
+   "apres": 346,
+   "serveur": 154,
+   "payante": 17,
    "interdite": 34
   },
   "swe": {
-   "avant": 124,
+   "avant": 97,
    "apres": 96,
-   "serveur": 11,
-   "payante": 17
+   "payante": 1
   },
   "tha": {
-   "avant": 74,
-   "apres": 66,
-   "payante": 2,
-   "serveur": 6
+   "avant": 72,
+   "apres": 65,
+   "serveur": 6,
+   "payante": 1
   },
   "tur": {
-   "avant": 179,
-   "apres": 155,
-   "serveur": 13,
-   "payante": 10,
+   "avant": 175,
+   "apres": 158,
+   "serveur": 10,
+   "payante": 6,
    "double": 1
   },
   "ukr": {
-   "avant": 138,
-   "apres": 101,
-   "serveur": 33,
+   "avant": 133,
+   "apres": 98,
+   "serveur": 31,
    "payante": 4
   },
   "vie": {
-   "avant": 123,
-   "apres": 112,
+   "avant": 122,
+   "apres": 111,
    "payante": 4,
    "serveur": 7
   },
   "zho": {
-   "avant": 231,
-   "apres": 136,
-   "serveur": 94,
+   "avant": 244,
+   "apres": 139,
+   "serveur": 104,
    "payante": 1
   }
  }
